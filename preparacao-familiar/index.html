@@ -79,6 +79,15 @@
   .kicker{color:var(--orange-700);font-weight:800;font-size:0.76rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:var(--space-3)}
   .sec-head h2{font-size:2rem;margin-bottom:var(--space-3)}
   .sec-head p{color:var(--text-secondary);line-height:var(--leading-relaxed)}
+  .prog{display:grid;grid-template-columns:1fr;gap:var(--space-5)}
+  @media(min-width:700px){ .prog{grid-template-columns:1fr 1fr} }
+  @media(min-width:1000px){ .prog{grid-template-columns:repeat(3,1fr)} }
+  .prog-g{background:var(--neutral-50);border-top:3px solid var(--brand-accent);border-radius:0 0 var(--radius-md) var(--radius-md);padding:var(--space-5)}
+  .prog-g h3{font-size:1.05rem;margin-bottom:var(--space-3);color:var(--text-primary)}
+  .prog-g ul{list-style:none;display:grid;gap:8px}
+  .prog-g li{position:relative;padding-left:18px;color:var(--text-secondary);font-size:.93rem;line-height:1.45}
+  .prog-g li::before{content:"";position:absolute;left:0;top:7px;width:7px;height:7px;border-radius:50%;background:var(--brand-accent)}
+  .prog-cert{margin-top:var(--space-7);text-align:center;font-size:1.1rem;color:var(--text-primary)}
   .lead-big{font-size:1.25rem;color:var(--text-primary);line-height:1.55;max-width:60ch}
 
   /* como funciona */
@@ -229,14 +238,14 @@
     </div>
     <div class="hero-copy">
       <div class="turma"><span class="pulse"></span>Inscrições abertas · 29, 30 e 31 de janeiro de 2027</div>
-      <h1>Curso Preparação Familiar</h1>
-      <p class="sub">Três dias de imersão ao ar livre com as oito modalidades práticas da IDE, para participantes a partir de 15 anos, conduzidos por instrutores com experiência militar e de campo — na Cachoeira Lydia, em Padre Bernardo (GO), a cerca de 1 hora de Brasília.</p>
+      <h1>Curso Presencial de Preparação Familiar 2027</h1>
+      <p class="sub">Três dias de imersão e treinamento prático no coração do Cerrado, unindo <strong style="color:#fff">sobrevivencialismo, sobrevivência e bushcraft</strong> para a segurança, a autonomia e a proteção da sua família. Para participantes a partir de 15 anos, com instrutores de experiência militar e de campo — na Cachoeira Lydia, em Padre Bernardo (GO), a cerca de 1 hora de Brasília.</p>
       <div class="ctas">
         <a class="btn btn-accent" href="/preparacao-familiar/inscricao" data-cta="inscricao-hero">Quero participar</a>
-        <a class="btn btn-ghost" href="#modalidades" style="color:#fff;border-color:rgba(255,255,255,.3)">Ver as 8 modalidades</a>
+        <a class="btn btn-ghost" href="#programa" style="color:#fff;border-color:rgba(255,255,255,.3)">Ver o que você vai aprender</a>
       </div>
       <div class="pf-stats">
-        <div class="st"><b>8</b><span>Modalidades</span></div>
+        <div class="st"><b>28</b><span>Temas práticos</span></div>
         <div class="st"><b>3 dias</b><span>29 a 31 de janeiro</span></div>
         <div class="st"><b>20</b><span>Vagas na turma</span></div>
         <div class="st"><b>15+</b><span>Anos de idade</span></div>
@@ -251,8 +260,9 @@
   <section class="section-light">
     <div class="wrap" style="max-width:860px">
       <div class="kicker">A proposta</div>
-      <h2 style="font-size:2rem;margin-bottom:var(--space-4)">Uma aula que acontece em campo</h2>
-      <p class="lead-big">Cada modalidade é uma atividade prática completa: você executa, erra, corrige e termina com um resultado que você mesmo construiu. Não há aula expositiva de meio período nem palestra com slides.</p>
+      <h2 style="font-size:2rem;margin-bottom:var(--space-4)">Se uma emergência acontecesse amanhã, você estaria preparado para proteger a sua família?</h2>
+      <p class="lead-big">Não espere a necessidade chegar para descobrir que deveria ter se preparado. Neste curso cada tema é uma atividade prática completa: você executa, erra, corrige e termina com um resultado que você mesmo construiu. Não há aula expositiva de meio período nem palestra com slides.</p>
+      <p style="margin-top:var(--space-6)"><a class="btn btn-ghost" href="https://www.instagram.com/reel/DgfUl77xaiQ/" target="_blank" rel="noopener" data-cta="video-curso-instagram">▶ Assista ao vídeo do curso no Instagram</a></p>
     </div>
   </section>
 
@@ -291,6 +301,22 @@
   </section>
 
   <!-- MODALIDADES -->
+  <!-- PROGRAMA COMPLETO -->
+  <section class="section-light" id="programa">
+    <div class="wrap" style="max-width:1040px">
+      <div class="sec-head center"><div class="kicker">Conteúdo programático</div><h2>O que você vai aprender</h2><p>28 temas práticos em 3 dias, do planejamento da família à sobrevivência no mato.</p></div>
+      <div class="prog">
+        <div class="prog-g"><h3>Plano da família</h3><ul><li>Planejamento e preparação familiar</li><li>Mochilas de emergência, veicular e PET</li><li>Armazenamento de alimentos</li><li>Energia e comunicação em emergências</li><li>Planos de evacuação</li></ul></div>
+        <div class="prog-g"><h3>Deslocamento</h3><ul><li>Preparação do veículo</li><li>Deslocamento em comboio veicular</li><li>Deslocamento a pé com a família</li></ul></div>
+        <div class="prog-g"><h3>Água e fogo</h3><ul><li>Obtenção, tratamento, transporte e armazenamento de água</li><li>Técnicas de obtenção de fogo</li><li>Tipos de fogões convencionais e improvisados</li><li>Tipos de fogueiras e suas finalidades</li></ul></div>
+        <div class="prog-g"><h3>Abrigo, orientação e resgate</h3><ul><li>Construção de abrigos</li><li>Orientação e navegação diurna e noturna</li><li>Técnicas de sinalização diurna e noturna</li><li>Pedidos de socorro e sinalização para equipes de busca e salvamento</li><li>Noções de primeiros socorros</li><li>Natação utilitária e meios de flutuação</li></ul></div>
+        <div class="prog-g"><h3>Técnicas de campo</h3><ul><li>Nós, voltas e amarras</li><li>Técnicas de camuflagem</li><li>Confecção de ferramentas primitivas</li><li>Confecção de armas primitivas — abordagem histórica e didática</li><li>Armadilhas de sobrevivência — demonstrações didáticas</li></ul></div>
+        <div class="prog-g"><h3>Rastreamento e alimentos da natureza</h3><ul><li>Noções de rastreamento humano e animal</li><li>Identificação de pegadas, rastros e vestígios</li><li>Reconhecimento de plantas e frutos do Cerrado</li><li>Identificação de espécies vegetais comestíveis e tóxicas</li><li>Obtenção de alimentos na natureza</li></ul></div>
+      </div>
+      <p class="prog-cert">🎖️ <strong>Curso com certificado e brevê.</strong></p>
+    </div>
+  </section>
+
   <section class="section-soft" id="modalidades">
     <div class="wrap">
       <div class="sec-head center"><div class="kicker">Visão geral</div><h2>As oito modalidades</h2><p>Todas podem ser contratadas isoladamente ou combinadas em um mesmo dia. A faixa etária indicada é o ponto de partida: o conteúdo é ajustado ao grupo que vai participar.</p><p class="idade-nota"><strong>Turma de janeiro:</strong> idade mínima de 15 anos. Quer levar um filho mais novo? <a href="https://wa.me/5561985641912?text=Ol%C3%A1!%20Quero%20levar%20um%20filho%20com%20menos%20de%2015%20anos%20no%20Curso%20Prepara%C3%A7%C3%A3o%20Familiar." target="_blank" rel="noopener" data-cta="idade-whatsapp">Fale com a organização no WhatsApp (61) 98564-1912</a>.</p></div>
@@ -521,11 +547,11 @@
       <div class="sec-head center"><div class="kicker">Inscrição · turma de janeiro</div><h2>Garanta a sua vaga</h2></div>
       <div class="box">
         <div class="ticket-head">
-          <div class="ticket-name">Curso Preparação Familiar</div>
+          <div class="ticket-name">Curso Presencial de Preparação Familiar 2027</div>
           <div class="ticket-sub">Imersão presencial de 3 dias · Academia IDE</div>
         </div>
         <dl class="ficha">
-          <div><dt>Datas</dt><dd>29, 30 e 31 de janeiro de 2027<br><span>sexta, sábado e domingo</span></dd></div>
+          <div><dt>Datas</dt><dd>29, 30 e 31 de janeiro de 2027<br><span>sexta, sábado e domingo · datas previstas</span></dd></div>
           <div><dt>Horário</dt><dd>Sexta às 8h até domingo às 15h</dd></div>
           <div><dt>Local</dt><dd>Cachoeira Lydia, Padre Bernardo (GO)<br><span>cerca de 1h de Brasília · <a href="https://www.google.com/maps/search/?api=1&query=Cachoeira+Lydia+Padre+Bernardo+GO" target="_blank" rel="noopener">ver no mapa</a></span></dd></div>
           <div><dt>Vagas</dt><dd>Turma limitada a 20 participantes</dd></div>
@@ -536,11 +562,11 @@
         <div class="price"><span class="cur">R$</span><span class="val">1.500</span></div>
         <p class="price-note"><strong>por pessoa</strong> · à vista no Pix ou em até 12x no cartão (com juros)</p>
         <ul class="incl">
-          <li><b>As 8 modalidades</b> — natação utilitária, nós e amarras, fogo primitivo, sobrevivência, preparação familiar, orientação e navegação, construção de abrigos e armadilhas</li>
+          <li><b>Os 28 temas do programa</b> — sobrevivencialismo, sobrevivência e bushcraft, na prática</li>
           <li><b>Alimentação completa</b></li>
           <li><b>Material de prática</b> — cordas, lonas, bússolas, kits e equipamento de segurança fornecidos pela IDE</li>
           <li><b>Equipe de instrutores</b> dimensionada para a turma, com supervisão em todas as atividades</li>
-          <li><b>Registro em foto e vídeo</b> e certificado de participação</li>
+          <li><b>Certificado e brevê</b> e registro em foto e vídeo</li>
         </ul>
         <a class="btn btn-accent btn-block" href="/preparacao-familiar/inscricao" data-cta="inscricao-oferta">Quero garantir minha vaga</a>
         <p class="fine">Pagamento na plataforma segura da Hubla. Cada participante tem a sua ficha, com os dados de saúde e o contato de emergência. Vai em família ou com amigos? Adicione até 5 pessoas na mesma pré-inscrição e pague tudo de uma vez. Depois confirmamos os detalhes com você pelo WhatsApp.</p>
