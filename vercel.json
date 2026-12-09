@@ -160,6 +160,16 @@
       "source": "/bluetti",
       "destination": "https://br.bluettipower.com/products/elite-100-v2-220v?variant=52254449828141",
       "permanent": false
+    },
+    {
+      "source": "/bluetti-30",
+      "destination": "https://br.bluettipower.com/products/elite-30-v2?variant=51707373257005",
+      "permanent": false
+    },
+    {
+      "source": "/bluetti-100",
+      "destination": "https://br.bluettipower.com/products/elite-100-v2-220v?variant=52254449828141",
+      "permanent": false
     }
   ],
   "rewrites": [
