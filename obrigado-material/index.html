@@ -107,9 +107,15 @@
         ["Aproveite os benefícios", "lives mensais, suporte no grupo e descontos em produtos e cursos."]
       ]
     };
-    var TITULO = { "comunidade-cardume": "Bem-vindo(a) ao Cardume! 🎉" };
-    var SUB = { "comunidade-cardume": "A sua assinatura da <strong>Comunidade Cardume</strong> foi confirmada. Bem-vindo(a) à rede que se prepara junto." };
-    var BOTAO = { "comunidade-cardume": "Acessar a comunidade na Hubla" };
+    PASSOS["faca-ide"] = [
+      ["Mande seu endereço no WhatsApp", "toque no botão abaixo e envie o endereço de entrega para combinarmos o frete."],
+      ["Sua faca entra em produção", "cada peça é forjada à mão e recebe numeração exclusiva."],
+      ["Envio em até 10 dias", "depois do pagamento, com bainha, certificado e embalagem personalizada."]
+    ];
+    var TITULO = { "comunidade-cardume": "Bem-vindo(a) ao Cardume! 🎉", "faca-ide": "Sua Faca IDE está garantida! 🔪" };
+    var SUB = { "comunidade-cardume": "A sua assinatura da <strong>Comunidade Cardume</strong> foi confirmada. Bem-vindo(a) à rede que se prepara junto.", "faca-ide": "Pagamento confirmado. Agora só falta combinarmos a <strong>entrega</strong> com você." };
+    var BOTAO = { "comunidade-cardume": "Acessar a comunidade na Hubla", "faca-ide": "Enviar meu endereço no WhatsApp" };
+    var LINK = { "faca-ide": "https://wa.me/5561993461237?text=" + encodeURIComponent("Olá! Comprei a Faca IDE pela Hubla. Segue meu endereço para a entrega:") };
 
     // o que oferecer depois de cada compra, em ordem (a 1ª vira o destaque)
     var CHAMADA = {
@@ -137,6 +143,7 @@
         if (SUB[slug]) sub.innerHTML = SUB[slug];
         else { sub.innerHTML = "<strong></strong>: o seu material já está liberado na sua área de compras da Hubla."; sub.querySelector("strong").textContent = p.nome; }
         if (BOTAO[slug]) document.getElementById("acessar").textContent = BOTAO[slug];
+        if (LINK[slug]) document.getElementById("acessar").href = LINK[slug];
         if (PASSOS[slug]) document.getElementById("passos").innerHTML = PASSOS[slug].map(function (s, i) {
           return '<div class="step"><span class="n">' + (i + 1) + '</span><p><b>' + esc(s[0]) + '</b> — ' + esc(s[1]) + '</p></div>';
         }).join("");

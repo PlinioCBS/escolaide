@@ -170,6 +170,11 @@
       "source": "/bluetti-100",
       "destination": "https://br.bluettipower.com/products/elite-100-v2-220v?variant=52254449828141",
       "permanent": false
+    },
+    {
+      "source": "/faca",
+      "destination": "https://pay.hub.la/ZCndtN8l7ziaKIjvzh0U",
+      "permanent": false
     }
   ],
   "rewrites": [

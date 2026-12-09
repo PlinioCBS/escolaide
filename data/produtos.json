@@ -85,8 +85,9 @@
         "/assets/faca-ide-2.webp",
         "/assets/faca-ide-1-recorte.webp"
       ],
-      "checkout": "mercadopago",
-      "disponivel": true
+      "checkout": "hubla",
+      "disponivel": true,
+      "link": "https://pay.hub.la/ZCndtN8l7ziaKIjvzh0U"
     },
     {
       "slug": "kit-bow-drill",

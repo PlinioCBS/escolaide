@@ -183,6 +183,7 @@
           '<a class="btn btn-ghost btn-block" href="' + waLink(p.nome) + '" target="_blank" rel="noopener">Tirar dúvida no WhatsApp</a>';
       } else if (p.checkout === "hubla") {
         cta = '<a class="btn btn-accent btn-block" href="' + esc(p.link || "#") + '">Comprar agora</a>';
+        if (p.tipo === "fisico") cta += '<a class="btn btn-ghost btn-block" href="' + waLink(p.nome) + '" target="_blank" rel="noopener">Tirar dúvida no WhatsApp</a>';
       } else { // whatsapp
         cta = '<a class="btn btn-wa btn-block" href="' + waLink(p.nome) + '" target="_blank" rel="noopener">Comprar pelo WhatsApp</a>' +
           '<p class="p-price-note" style="margin-top:8px">Peça feita sob encomenda — combinamos valor, frete e prazo no WhatsApp.</p>';
