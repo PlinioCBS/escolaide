@@ -155,6 +155,11 @@
       "source": "/obrigado-comunidade",
       "destination": "/obrigado-material?p=comunidade-cardume",
       "permanent": false
+    },
+    {
+      "source": "/bluetti",
+      "destination": "https://br.bluettipower.com/products/elite-100-v2-220v?variant=52254449828141",
+      "permanent": false
     }
   ],
   "rewrites": [
